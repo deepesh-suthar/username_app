@@ -1,17 +1,48 @@
-# username_app
+# Username App 🚀
 
-A new Flutter project.
+A simple Flutter app built using **Provider State Management**.  
+This project demonstrates navigation, state management, and clean UI structure in Flutter.
 
-## Getting Started
+---
+## 🎥 Demo
+<img width="400" height="800" alt="username" src="https://github.com/user-attachments/assets/dfbb7175-6fc2-467b-9153-9566ebcf6003" />
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## ✨ Features
+
+- 📱 Bottom Navigation Bar
+- 🔄 Provider State Management
+- 👤 User Profile Handling
+- ⚙️ Settings Page
+- 🎨 Clean UI Design
+- 🚀 Beginner Friendly Flutter Architecture
+
+---
+
+## 🛠️ Tech Stack
+
+- Flutter
+- Dart
+- Provider
+
+---
+
+## 📂 Project Structure
+
+```bash
+lib/
+│
+├── Pages/
+│   ├── home_page.dart
+│   └── setting_page.dart
+│
+├── Provider/
+│   └── user_provider.dart
+│
+├── widgets/
+│   └── bottom_navbar.dart
+│
+└── main.dart
